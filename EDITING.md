@@ -18,8 +18,8 @@
 
 ## Adding photographs
 
-1. Save a resized JPEG, PNG or WebP image to `assets/photos/` (e.g. `team-2002.jpg`).
-2. Add a row to `data/photos.csv` with `filename` set to `team-2002.jpg` (without the folder path).
+1. Save a resized JPEG, PNG or WebP image to `assets/photos/gallery/` (e.g. `team-2002.jpg`).
+2. Add a row to `data/photos.csv` with `filename` set to `gallery/team-2002.jpg` (relative to `assets/photos/`).
 3. Provide a meaningful `alt` description, caption, year and credit.
 4. Obtain permission to publish photographs where necessary, especially images of minors.
 5. If a filename is blank, the gallery displays a placeholder. Use simple filenames without spaces where possible.
@@ -48,3 +48,5 @@ The match CSV is not yet displayed on the site.
 Both supplied photographs are already installed in `assets/photos/`. Edit `data/photos.csv` to change their captions, dates or credits. Edit `data/timeline.csv` to add verified milestones. Keep CSV column headings unchanged and save as UTF-8 CSV. The homepage automatically displays the timeline entries and currently features the 2003 image.
 
 Photo filenames use lowercase letters, numbers and hyphens, with lowercase extensions (.jpg, .png or .webp). Use descriptive names for venues and pubs (e.g. oz-dome.png or pattys-pub.jpg) and team-YYYY-MM or team-YYYY-MM-DD for dated team photos. Preserve the original image format; use .jpg for JPEG files.
+
+Photos are organised under `assets/photos/`: `gallery/` for archive photographs, `stadia/` for venues, `post-match/` for pubs and restaurants, `branding/` for the club badge, `honours/` for honours images, and `2026-27-squad/` for player portraits. Keep each filename’s spelling and letter case when updating links.

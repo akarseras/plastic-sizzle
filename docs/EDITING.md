@@ -18,8 +18,8 @@
 
 ## Adding photographs
 
-1. Save a resized JPEG, PNG or WebP image to `assets/photos/` (e.g. `team-2002.jpg`).
-2. Add a row to `data/photos.csv` with `filename` set to `team-2002.jpg` (without the folder path).
+1. Save a resized JPEG, PNG or WebP image to `assets/photos/gallery/` (e.g. `team-2002.jpg`).
+2. Add a row to `data/photos.csv` with `filename` set to `gallery/team-2002.jpg` (relative to `assets/photos/`).
 3. Provide a meaningful `alt` description, caption, year and credit.
 4. Obtain permission to publish photographs where necessary, especially images of minors.
 5. If a filename is blank, the gallery displays a placeholder. Use simple filenames without spaces where possible.
@@ -55,3 +55,5 @@ Photo filenames use lowercase letters, numbers and hyphens, with lowercase exten
 ## Past Standings
 
 Edit `data/past-standings.csv` to update the Past Standings page. Each row is one team in a division table. Keep the original team order within each season, and keep the same season, league, division and source URL on every row of that table. Columns are season, league, division, source, team, played, won, lost, drawn, goals_for, goals_against, goal_difference, points and shirt. The shirt value uses `pattern/primary-colour/secondary-colour` (for example, `full/firebrick/white` or `vertical-stripes/black/white`). Keep archive season labels even when they differ from the league name. Table positions do not necessarily represent playoff placings.
+
+Photos are organised under `assets/photos/`: `gallery/` for archive photographs, `stadia/` for venues, `post-match/` for pubs and restaurants, `branding/` for the club badge, `honours/` for honours images, and `2026-27-squad/` for player portraits. Keep each filename’s spelling and letter case when updating links.
