@@ -121,3 +121,24 @@
   object-fit: contain;
   background: var(--cream);
 }
+
+/* Founder portrait in the opening club story. */
+.club-story-photo {
+  max-width: 280px;
+  margin: 24px auto 0;
+  text-align: center;
+}
+.club-story-photo a { display: block; cursor: zoom-in; }
+.club-story-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+}
+.club-story-photo figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
