@@ -115,3 +115,9 @@
 @media (max-width: 480px) {
   .album-grid { grid-template-columns: 1fr; }
 }
+
+/* Show the complete founder portrait in the gallery thumbnail. */
+.photo-card .photo-open img[src$="/PeterD.png"] {
+  object-fit: contain;
+  background: var(--cream);
+}
