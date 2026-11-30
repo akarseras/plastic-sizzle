@@ -89,3 +89,14 @@
 
 /* Keep the full portrait kit photograph visible in its gallery thumbnail. */
 .photo-card .photo-open img[src$="/dec-saka.png"]{object-fit:contain;background:var(--cream)}
+
+/* Full-size player portraits inside squad stickers. */
+.album-portrait-photo { overflow: hidden; }
+.album-portrait-photo img {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 1;
+}
