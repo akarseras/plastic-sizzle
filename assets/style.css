@@ -101,6 +101,11 @@
   opacity: 1;
 }
 
+/* Raise Stefan Buj's face within his squad portrait. */
+.album-portrait-photo img[src$="/Stef.jpg"] {
+  object-position: center 35%;
+}
+
 /* Larger squad portraits, with access to the original image. */
 .album-full-photo {
   display: inline-block;
