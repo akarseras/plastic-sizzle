@@ -107,7 +107,9 @@
 }
 .album-portrait-photo img[src$="/AdamR.jpg"],
 .album-portrait-photo img[src$="/Homero.jpg"],
-.album-portrait-photo img[src$="/Liam.jpg"] {
+.album-portrait-photo img[src$="/Liam.jpg"],
+.album-portrait-photo img[src$="/Simon.jpg"],
+.album-portrait-photo img[src$="/JonH.jpg"] {
   object-position: center 30%;
 }
 
