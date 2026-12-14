@@ -105,6 +105,10 @@
 .album-portrait-photo img[src$="/Stef.jpg"] {
   object-position: center 35%;
 }
+.album-portrait-photo img[src$="/AdamR.jpg"],
+.album-portrait-photo img[src$="/Homero.jpg"] {
+  object-position: center 30%;
+}
 
 /* Larger squad portraits, with access to the original image. */
 .album-full-photo {
