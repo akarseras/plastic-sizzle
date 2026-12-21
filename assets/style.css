@@ -114,6 +114,11 @@
   object-position: center 30%;
 }
 
+.album-portrait-photo img[src$="/AndyK.jpg"],
+.album-portrait-photo img[src$="/Christian.jpg"] {
+  object-position: center 55%;
+}
+
 /* Larger squad portraits, with access to the original image. */
 .album-full-photo {
   display: inline-block;
