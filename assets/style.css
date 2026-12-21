@@ -160,3 +160,7 @@
   font-size: 14px;
   line-height: 1.5;
 }
+
+.photo-card .photo-open img[src$="/StefBadge.jpg"] {
+  object-position: center 35%;
+}
